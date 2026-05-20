@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олександр Григорчук | Персональний радник та експерт</title>
+    
+    <style>
+        :root {
+            --bg-color: #12161A;
+            --card-bg: #1A2026;
+            --accent-color: #D4AF37; /* Преміальне золото */
+            --text-main: #FFFFFF;
+            --text-muted: #A0AEC0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            padding: 80px 0 40px 0;
+            text-align: center;
+            border-bottom: 1px solid #232B35;
+        }
+
+        .profile-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .profile-subtitle {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            margin: 0 0 20px 0;
+            font-weight: 400;
+        }
+
+        .lead-text {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #000;
+            padding: 15px 35px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            background-color: #FFF;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin: 60px 0 40px 0;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: var(--accent-color);
+            margin: 10px auto 0 auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1px));
+            gap: 30px;
+            grid-auto-rows: 1fr;
+        }
+        
+        @media(min-width: 768px) {
+            .grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 6px;
+            border-top: 3px solid var(--accent-color);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            color: var(--accent-color);
+            font-size: 1.3rem;
+            margin-top: 0;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            color: var(--text-muted);
+        }
+
+        .card ul li {
+            margin-bottom: 12px;
+        }
+
+        .control-block {
+            background-color: #1E262F;
+            padding: 30px;
+            border-radius: 6px;
+            margin-top: 40px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .control-block h4 {
+            margin-top: 0;
+            color: var(--text-main);
+            font-size: 1.2rem;
+        }
+
+        .cta-section {
+            background-color: var(--card-bg);
+            padding: 50px;
+            border-radius: 6px;
+            text-align: center;
+            margin: 60px 0;
+        }
+
+        .cta-section h2 {
+            margin-top: 0;
+        }
+
+        .messenger-notice {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-top: -10px;
+            margin-bottom: 25px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid #232B35;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="profile-title">ОЛЕКСАНДР ГРИГОРЧУК</div>
+            <div class="profile-subtitle">Персональний Радник • Експерт з Управління Активами</div>
+            <p class="lead-text">
+                Комплексне вирішення завдань будь-якої складності для успішних людей. 
+                Об'єднання юридичної експертизи, антикризового менеджменту та практичного контролю в одній особі.
+            </p>
+            <a href="#contact" class="btn">Конфіденційна консультація</a>
+        </header>
+
+        <main>
+            <h2 class="section-title">Сфери Компетенції та Напрямки</h2>
+            
+            <div class="grid">
+                <div class="card">
+                    <h3>⚖️ Правовий Захист & Безпека</h3>
+                    <ul>
+                        <li><strong>Юрист за освітою:</strong> Кваліфіковане вирішення цивільних справ та правовий супровід активів.</li>
+                        <li><strong>Взаємодія з органами:</strong> Багатий досвід врегулювання та вирішення питань у правоохоронній сфері.</li>
+                        <li><strong>Експерт з нерухомості та авто:</strong> Повний контроль юридичної чистоти та безпеки угод із землею, майном та транспортом.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🏢 Управління Майном & Будівництво</h3>
+                    <ul>
+                        <li><strong>Управитель нерухомості:</strong> Сертифікований та досвідчений менеджер-управитель багатоквартирних будинків.</li>
+                        <li><strong>Будівництво та дизайн:</strong> Практичний досвід реалізації будівельних проєктів та створення унікальних інтер'єрних рішень.</li>
+                        <li><strong>Антикризове управління:</strong> Забезпечення життєдіяльності та розвитку великих об'єктів.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>💼 Бізнес-Менеджмент & HR</h3>
+                    <ul>
+                        <li><strong>Експерт з HR:</strong> Професійний підбір персоналу преміум-рівня та формування ефективних команд.</li>
+                        <li><strong>Управління командами:</strong> Лідерський досвід координації масштабних процесів та великих колективів.</li>
+                        <li><strong>Широкий спектр завдань:</strong> Від задоволення базових операційних потреб до стратегічного розвитку бізнесу.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="control-block">
+                <h4>🛠️ Особистий практичний досвід та тотальний контроль підрядників</h4>
+                <p style="color: var(--text-muted); margin-bottom: 0;">
+                    Маючи особистий досвід у багатьох технічних та прикладних спеціальностях, Олександр Григорчук забезпечує безкомпромісний аудит та управління діяльністю профільних експертів. Ви отримуєте замовника, який розмовляє однією мовою та жорстко контролює якість роботи <strong>менеджерів, ріелторів, фінансистів, юристів, будівельників, зварювальників та технічного персоналу (клінінгу)</strong>. Жодних завищених кошторисів чи зірваних дедлайнів.
+                </p>
+            </div>
+
+            <div id="contact" class="cta-section">
+                <h2>Делегуйте завдання професіоналу</h2>
+                <p class="lead-text" style="font-size: 1.1rem;">
+                    Якщо вам потрібен сильний союзник для захисту інтересів, оптимізації процесів або тотального контролю ваших проєктів — залиште запит на первинний аудит.
+                </p>
+                <p style="font-size: 1.5rem; color: var(--accent-color); font-weight: bold; margin-bottom: 10px;">
+                    <a href="tel:+380500572638" style="color: var(--accent-color); text-decoration: none;">+38 (050) 057-26-38</a>
+                </p>
+                <p class="messenger-notice">Зв'язок доступний через будь-який зручний для вас месенджер (Viber, Telegram, WhatsApp)</p>
+                <a href="tel:+380500572638" class="btn">Зв'язатися прямо зараз</a>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 Олександр Григорчук. Усі права захищені. Конфіденційність гарантовано.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
